@@ -1,42 +1,66 @@
 # Soroush Osivand
 
-**Senior Full-Stack & AI Engineer** — Toronto, Ontario 🇨🇦
+**AI Forward Deployed Engineer** · Toronto, Canada
 
-I build production web and mobile applications end to end: frontend, backend, infrastructure, and the LLM systems inside them.
+I take AI agents from a customer's problem to production. I scope it with the people who have the problem, build the first working version myself, and stay until it is in use.
 
-15+ years across engineering, product management, and founding companies. I've been a CTO and a CEO, and I still write code — that's the part I want to keep doing.
+[LinkedIn](https://www.linkedin.com/in/SoroushOsivand) · [YouTube](https://www.youtube.com/@soroushosivand) · [X](https://x.com/SoroushOsivand) · [Email](mailto:SoroushOsivand@gmail.com)
 
----
+<br>
 
-### What I'm building
+## Live products
 
-**[TaxFi](https://www.taxfi.ca)** — Free Canadian tax and bookkeeping app, live on the [App Store](https://apps.apple.com/us/app/taxfi/id6826441077). Reads statements from any Canadian bank, sorts every transaction, and prepares personal and small-business tax (T1, T2125, HST, payroll) on the device. The books are encrypted on the device and sync between devices over Wi-Fi with no server. AI answers through the Claude API, after a built-in knowledge pack answers on the device first. SwiftUI · Swift 6 · SQLite · Cloudflare Workers · Claude API.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.doyo.ca"><img src="assets/doyo.png" alt="Doyo, an AI agent for home services, live at doyo.ca"></a>
+      <h3><a href="https://www.doyo.ca">Doyo</a></h3>
+      An AI agent for home services. Describe what broke, in any language, or send a photo. The agent turns it into a priced job and dispatches it in real time to a verified pro nearby.
+      <br><sub>GPT-4o · Node.js · TypeScript · PostgreSQL/PostGIS · Redis · Socket.io · Next.js · React Native</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sorooshx.com"><img src="assets/sorooshx.png" alt="SorooshX, a real-time trading platform, live at sorooshx.com"></a>
+      <h3><a href="https://sorooshx.com">SorooshX</a></h3>
+      A real-time trading platform with 29,000+ registered users in 15+ languages. Backend rewritten in Go behind a strangler gateway. Native apps on a Kotlin Multiplatform core.
+      <br><sub>Go · PostgreSQL · Redis · WebSocket · Next.js · Kotlin Multiplatform · SwiftUI · Jetpack Compose</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.taxfi.ca"><img src="assets/taxfi.png" alt="TaxFi, a private Canadian tax and bookkeeping app, live at taxfi.ca"></a>
+      <h3><a href="https://www.taxfi.ca">TaxFi</a></h3>
+      Private tax and bookkeeping for Canada, <a href="https://apps.apple.com/us/app/taxfi/id6826441077">live on the App Store</a>. A knowledge pack answers on the device first; only the rest goes to the Claude API. Books stay encrypted on the device.
+      <br><sub>Claude API · Swift 6 · SwiftUI · SQLite · Kotlin/Compose · Cloudflare Workers</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://adfi.ca"><img src="assets/adfi.png" alt="ADFI, a multi-agent AI marketing team, live at adfi.ca"></a>
+      <h3><a href="https://adfi.ca">ADFI</a></h3>
+      A marketing team of six AI agents that work in parallel for a small business, on an agent kernel with reusable skills. Usage-metered billing on Stripe.
+      <br><sub>Claude API · GPT-4o · TypeScript · Next.js · tRPC · Prisma · Stripe</sub>
+    </td>
+  </tr>
+</table>
 
-**[Doyo](https://doyo.ca)** — AI-native marketplace for home and professional services in Canada. Natural-language booking engine on GPT-4o that interprets free-text requests in any language, with a WebSocket layer for real-time provider matching. Next.js · Node.js · PostgreSQL · React Native · AWS.
+## Open source
 
-**[ADFI](https://adfi.ca)** — Multi-agent AI marketing platform. Node.js orchestration layer coordinating six specialized agents in parallel, behind Stripe subscription billing with usage metering. Next.js · Claude API · GPT-4o · Stripe.
+- **[StayClean](https://github.com/soroushosivand/stayclean-app)** · macOS app, CLI and shell scanners that check a machine or a git repository for JavaScript supply-chain backdoors before they run. I wrote it after cleaning up a real npm compromise.
+- **[OpenBand](https://openband.io)** · decentralized mesh network: Go routing layer, OpenWRT and Raspberry Pi firmware, iOS and Android clients.
 
-**[SorooshX](https://sorooshx.com)** — Real-time trading platform serving 29,000+ registered users across 15+ languages. React frontend with live market data and interactive charting; Node.js microservices with Redis-cached order books. React Native apps on iOS and Android.
+## How I work
 
-**[SSE Exchange](https://www.sse.exchange)** — AI agent trading platform on Arbitrum. Natural-language interface that parses described strategies, validates them, and deploys them as autonomous on-chain agents. React · Node.js · Solidity · LLM orchestration.
+| Step | What happens |
+|---|---|
+| Scope | Sit with the customer. Find the one workflow worth automating and how success is measured. |
+| Prototype | A working agent on real data in days, not a slide deck. |
+| Ship | Web, mobile, API and infrastructure, built and deployed by me. |
+| Stay | Measure, fix, control cost, hand over. |
 
-**[OpenBand](https://openband.io)** — Open-source DePIN mesh network. Go routing layer, firmware for OpenWRT and Raspberry Pi, macOS gateway, iOS/Android clients.
+**Stack** · Claude API · OpenAI · multi-agent orchestration · TypeScript · Node.js · Go · Python · React · Next.js · React Native · Swift · Kotlin · PostgreSQL · Redis · AWS · Cloudflare Workers
 
----
+## Background
 
-### Stack
+15 years of shipping software: 8 years running a consultancy as the client-facing technical lead, CTO at a startup accelerator, then founder-engineer of the products above.
 
-**Frontend** React · Next.js · TypeScript · React Native
-**Backend** Node.js · Python · REST · GraphQL · WebSocket
-**Data** PostgreSQL · Redis · MongoDB
-**AI/LLM** Claude API · GPT-4o · multi-agent orchestration · LangChain
-**Infra** AWS · Vercel · Docker · Kubernetes · GitHub Actions
-**Web3** Solidity · Base · Arbitrum · Polygon
+I also make videos about the AI economy and AI jobs: **[The numbers behind the AI headlines](https://www.youtube.com/@soroushosivand)**.
 
----
-
-### Currently
-
-Building Doyo, and open to senior full-stack or AI engineering roles across the Greater Toronto Area — on-site, hybrid, or remote.
-
-📧 SoroushOsivand@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/SoroushOsivand)
+**Open to AI Forward Deployed Engineer and Applied AI roles** in Toronto or remote across North America.
