@@ -21,7 +21,7 @@ I take AI agents from a customer's problem to production. I scope it with the pe
     <td width="50%" valign="top">
       <a href="https://sorooshx.com"><img src="assets/sorooshx.png" alt="SorooshX, a real-time trading platform, live at sorooshx.com"></a>
       <h3><a href="https://sorooshx.com">SorooshX</a></h3>
-      A real-time trading platform with 29,000+ registered users in 15+ languages. Backend rewritten in Go behind a strangler gateway. Native apps on a Kotlin Multiplatform core.
+      A real-time trading platform with 50,000+ registered users in 15+ languages. Backend rewritten in Go behind a strangler gateway. Native apps on a Kotlin Multiplatform core.
       <br><sub>Go · PostgreSQL · Redis · WebSocket · Next.js · Kotlin Multiplatform · SwiftUI · Jetpack Compose</sub>
     </td>
   </tr>
