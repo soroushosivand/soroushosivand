@@ -21,8 +21,8 @@ I take AI agents from a customer's problem to production. I scope it with the pe
     <td width="50%" valign="top">
       <a href="https://sorooshx.com"><img src="assets/sorooshx.png" alt="SorooshX, a real-time trading platform, live at sorooshx.com"></a>
       <h3><a href="https://sorooshx.com">SorooshX</a></h3>
-      A real-time trading platform with 50,000+ registered users in 15+ languages. Backend rewritten in Go behind a strangler gateway. Native apps on a Kotlin Multiplatform core.
-      <br><sub>Go · PostgreSQL · Redis · WebSocket · Next.js · Kotlin Multiplatform · SwiftUI · Jetpack Compose</sub>
+      A real-time trading platform in 15+ languages: trade crypto, gold, oil and stocks from one wallet. Native iOS and Android apps. Sister product: <a href="https://sse.exchange">SSE Exchange</a>, on-chain perpetuals with AI trading agents.
+      <br><sub>Real-time systems · Native iOS and Android · Web</sub>
     </td>
   </tr>
   <tr>
