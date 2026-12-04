@@ -8,6 +8,16 @@ I take AI agents from a customer's problem to production. I scope it with the pe
 
 <br>
 
+## Building in the open: StayClean
+
+<a href="https://github.com/soroushosivand/stayclean-app"><img src="https://raw.githubusercontent.com/soroushosivand/stayclean-app/main/docs/images/social-card.png" alt="StayClean: find supply-chain backdoors before they run" width="100%"></a>
+
+A backdoor lived on my Mac for weeks and survived a wipe. **[StayClean](https://github.com/soroushosivand/stayclean-app)** is the scanner that found it: a read-only Mac app and CLI that checks your machine and your repositories for npm supply-chain backdoors before they run. There is also a [shell version](https://github.com/soroushosivand/stayclean) for macOS and Windows, no build needed.
+
+[![Stars](https://img.shields.io/github/stars/soroushosivand/stayclean-app?style=social)](https://github.com/soroushosivand/stayclean-app/stargazers) · **Contributors welcome**, especially for the Windows app: [good first issues](https://github.com/soroushosivand/stayclean-app/labels/good%20first%20issue)
+
+<br>
+
 ## Live products
 
 <table>
@@ -43,7 +53,6 @@ I take AI agents from a customer's problem to production. I scope it with the pe
 
 ## Open source
 
-- **[StayClean](https://github.com/soroushosivand/stayclean-app)** · macOS app, CLI and shell scanners that check a machine or a git repository for JavaScript supply-chain backdoors before they run. I wrote it after cleaning up a real npm compromise.
 - **[OpenBand](https://openband.io)** · decentralized mesh network: Go routing layer, OpenWRT and Raspberry Pi firmware, iOS and Android clients.
 
 ## How I work
